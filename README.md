@@ -100,6 +100,13 @@ Use the top action bar to download extracted data (**Export CSV** / **Export JSO
 
 ---
 
+### 12. Validation Results & Error Detection (`Needs Review`)
+When required fields are missing or validation rules fail, the **Validation Results** panel flags the document as **Needs Review** and lists each rule error clearly.
+
+![Validation Results and Missing Field Errors](docs/screenshots/Error.png)
+
+---
+
 ## Core Extraction Features
 
 - **Document Types**:
@@ -107,7 +114,7 @@ Use the top action bar to download extracted data (**Export CSV** / **Export JSO
   - **Receipt (`prebuilt-receipt`)** — Merchant, transaction date, totals, tax, and purchased items.
 - **Supported Files**: `PDF`, `JPG`, `JPEG`, `PNG`, `BMP`, `TIFF`, `HEIF` (configurable size limit via `VITE_MAX_FILE_MB`).
 - **Interactive Preview**: Bidirectional sync between extracted fields/line items and bounding-box highlights (`Selected Only` / `All Highlights` + `Smart Colors`).
-- **Editing & Export**: Inline field and line-item editing with restore-to-original, plus one-click **Export CSV** and **Export JSON**.
+- **Validation & Editing**: Flags missing required fields and rule errors (`Needs Review`), supports inline field/line-item editing with restore-to-original, plus one-click **Export CSV** and **Export JSON**.
 
 ---
 
